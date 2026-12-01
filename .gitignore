@@ -1,0 +1,17 @@
+# Virtual environments & Python caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Build artifacts (PyInstaller & Inno Setup)
+build/
+dist/
+
+# Secrets & local runtime files (NEVER commit API keys)
+config.json
+.env
+*.env
+*.wav
+*.log
